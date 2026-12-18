@@ -118,7 +118,7 @@ export function OurStory() {
               </div>
 
               {/* FOUNDERS */}
-              <div className="grid gap-6 md:grid-cols-3">
+              <div className="grid gap-6 md:grid-cols-2">
                 {/* Aprul */}
                 <div className="p-6 border border-white/10 bg-white/5 backdrop-blur-md hover:bg-white/[0.07] transition-all duration-500">
                   <h4 className="font-serif text-lg text-primary">
@@ -142,19 +142,6 @@ export function OurStory() {
                   </p>
                   <p className="text-sm text-white/70 leading-relaxed">
                     {t("story.fahim.description")}
-                  </p>
-                </div>
-
-                {/* Esrat */}
-                <div className="p-6 border border-white/10 bg-white/5 backdrop-blur-md hover:bg-white/[0.07] transition-all duration-500">
-                  <h4 className="font-serif text-lg text-primary">
-                    {t("story.esrat.name")}
-                  </h4>
-                  <p className="text-xs text-white/50 mb-3">
-                    {t("story.esrat.role")}
-                  </p>
-                  <p className="text-sm text-white/70 leading-relaxed">
-                    {t("story.esrat.description")}
                   </p>
                 </div>
               </div>
